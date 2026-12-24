@@ -14,14 +14,14 @@ const LINK_TYPE = {
 
 export const FEATURED_PROJECTS = [
   {
-    id: 'proj-greywake', name: 'GreyWake: Project Somnium', status: 'dev',
-    hook: 'Solo-programmed horror game, upcoming on Steam.',
-    desc: "An upcoming 3D horror game for Steam, built in Unity by a small indie team. Tentative release: Dec 2026.",
-    contribution: "I'm the only programmer in the team, owning gameplay mechanics, core systems, NPC/enemy AI, the build pipeline, tools, Steam SDK integration, and a plug-and-play save/load system with in-editor data protection and auto-persistent runtime IDs for ScriptableObjects, while also contributing to game design, project management, and overall direction.",
-    tags: ['Horror', 'Solo Programmer', 'NPC AI', 'Save Systems'],
+    id: 'proj-greywake', name: 'GreyWake: Project Somnium - Prelude', status: 'released',
+    hook: 'Solo-programmed horror game demo for Ethi Games, released on Steam.',
+    desc: "An 3D puzzle-horror game demo for Steam, built in Unity by a small indie team.",
+    contribution: "As the only programmer in the team, I owned gameplay mechanics, core systems, NPC/enemy AI, the build pipeline, tools, Steam SDK integration, and a plug-and-play save/load system with in-editor data protection and auto-persistent runtime IDs for ScriptableObjects, while also contributing to game design, project management, and overall direction.",
+    tags: ['Horror', 'Puzzle', 'NPC AI', 'Save Systems'],
     thumb: 'assets/projects/greywake.jpg',
     links: [
-      { type: LINK_TYPE.STEAM, url: 'https://store.steampowered.com/app/4931620/GreyWake_Project_Somnium?utm_source=iolftpga.io.gh' },
+      { type: LINK_TYPE.STEAM, url: 'https://store.steampowered.com/app/5247820/GreyWake_Project_Somnium_Prelude?utm_source=iolftpga.io.gh' },
     ]
   },
   {
